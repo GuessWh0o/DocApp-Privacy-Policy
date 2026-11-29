@@ -10,11 +10,12 @@
         "achi",
         "icd10"
       ],
-      "version": "1.0.0",
-      "sizeBytes": 522494,
-      "url": "https://github.com/GuessWh0o/DocApp-Privacy-Policy/releases/download/v1.0.0/ua.zip",
-      "sha256": "b59110dc4f2fac6963aaeef9e572fcd03db4d0e28ffe131ef6a5976633eb592c",
-      "compressed": "zip"
+      "version": "1.0.1",
+      "sizeBytes": 523589,
+      "url": "https://github.com/GuessWh0o/DocApp-Privacy-Policy/releases/download/v1.0.1/ua.zip",
+      "sha256": "27f6e0a9ab228e5f3b3df11365160815a1d454e80f2a6463b768f4207aef065d",
+      "compressed": "zip",
+      "notes": "Цей випуск поповнює довідник новими кодами: розширено «Пакет №9» (+33 процедури, зокрема консультація стоматолога-хірурга та нові лабораторні дослідження), додано класи МКХ-10 U08–U12 (наслідки COVID-19), уточнено коди нападів X85–Y09, A54.1, G93.80, G93.82 та 6 нових лабораторних кодів АКМІ."
     }
   ]
 }
